@@ -1,0 +1,9 @@
+# Dependencias de Node.js
+node_modules/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Variables de entorno
+.env

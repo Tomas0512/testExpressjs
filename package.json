@@ -1,0 +1,17 @@
+{
+  "name": "sistema-estudiantes",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de estudiantes - Clase 2",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["estudiantes", "backend", "sena"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
